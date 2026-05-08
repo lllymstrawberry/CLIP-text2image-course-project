@@ -1,0 +1,40 @@
+Loading weights: 100%
+ 398/398 [00:00<00:00, 772.14it/s, Materializing param=visual_projection.weight]
+CLIPModel LOAD REPORT from: openai/clip-vit-base-patch32
+Key                                  | Status     |  | 
+-------------------------------------+------------+--+-
+vision_model.embeddings.position_ids | UNEXPECTED |  | 
+text_model.embeddings.position_ids   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading pipeline components...: 100%
+ 7/7 [00:13<00:00,  1.92s/it]
+Loading weights: 100%
+ 196/196 [00:01<00:00, 260.60it/s, Materializing param=text_model.final_layer_norm.weight]
+CLIPTextModel LOAD REPORT from: /root/.cache/huggingface/hub/models--OFA-Sys--small-stable-diffusion-v0/snapshots/38e10e5e71e8fbf717a47a81e7543cd01c1a8140/text_encoder
+Key                                | Status     |  | 
+-----------------------------------+------------+--+-
+text_model.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+An error occurred while trying to fetch /root/.cache/huggingface/hub/models--OFA-Sys--small-stable-diffusion-v0/snapshots/38e10e5e71e8fbf717a47a81e7543cd01c1a8140/unet: Error no file named diffusion_pytorch_model.safetensors found in directory /root/.cache/huggingface/hub/models--OFA-Sys--small-stable-diffusion-v0/snapshots/38e10e5e71e8fbf717a47a81e7543cd01c1a8140/unet.
+Defaulting to unsafe serialization. Pass `allow_pickle=False` to raise an error instead.
+The config attributes {'predict_epsilon': True} were passed to DPMSolverMultistepScheduler, but are not expected and will be ignored. Please verify your scheduler_config.json configuration file.
+Loading weights: 100%
+ 396/396 [00:03<00:00, 88.57it/s, Materializing param=visual_projection.weight]
+StableDiffusionSafetyChecker LOAD REPORT from: /root/.cache/huggingface/hub/models--OFA-Sys--small-stable-diffusion-v0/snapshots/38e10e5e71e8fbf717a47a81e7543cd01c1a8140/safety_checker
+Key                                               | Status     |  | 
+--------------------------------------------------+------------+--+-
+vision_model.vision_model.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+An error occurred while trying to fetch /root/.cache/huggingface/hub/models--OFA-Sys--small-stable-diffusion-v0/snapshots/38e10e5e71e8fbf717a47a81e7543cd01c1a8140/vae: Error no file named diffusion_pytorch_model.safetensors found in directory /root/.cache/huggingface/hub/models--OFA-Sys--small-stable-diffusion-v0/snapshots/38e10e5e71e8fbf717a47a81e7543cd01c1a8140/vae.
+Defaulting to unsafe serialization. Pass `allow_pickle=False` to raise an error instead.
+2026-05-07 10:30:12,345 - INFO - 当前使用设备: cuda
+2026-05-07 10:30:12,346 - INFO - CLIP 模型加载完成
+2026-05-07 10:30:12,347 - INFO - 扩散模型加载完成
+2026-05-07 10:30:15,123 - INFO - 正在处理提示词: a cute cat wearing a wizard hat
+2026-05-07 10:30:15,124 - INFO - 正在生成 3 张候选图..
